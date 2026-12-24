@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA клуб астрономии</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #181818;
+            color: white;
+        }
+
+        header {
+            background-color: #c72ead;
+            color: white;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            min-height: 80vh;
+            padding: 60px 10%;
+            box-sizing: border-box;
+        }
+
+        h1 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            color: #7e0263;
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .main-screen {
+            background-color: #181818;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .main-screen p {
+            max-width: 550px;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #eb25c0;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        .button:hover {
+            background-color: #181818;
+        }
+
+        .about {
+            background-color: #181818;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #181818;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 22px;
+            width: 250px;
+            box-sizing: border-box;
+        }
+
+        .card h3 {
+            color: #8a1e6a;
+        }
+
+        .program {
+            background-color: #181818;
+        }
+
+        .schedule {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #181818;
+        }
+
+        .schedule th, .schedule td {
+            border: 1px solid #ccc;
+            padding: 15px;
+            text-align: left;
+        }
+
+        .schedule th {
+            background-color: #181818;
+        }
+
+        .contacts {
+            background-color: #181818;
+        }
+
+        form {
+            max-width: 400px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 11px;
+            margin: 8px 0 15px;
+            border: 1px solid #bbb;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        textarea {
+            height: 100px;
+        }
+
+        button {
+            background-color: #eb25ba;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d81da9;
+        }
+
+        footer {
+            background-color: #791342;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2 style="color: white; margin: 0;">NOVA</h2>
+            <div>
+                <a href="#home">Главная</a>
+                <a href="#about">О клубе</a>
+                <a href="#directions">Направления</a>
+                <a href="#program">Расписание</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="main-screen" id="home">
+        <h1>Открой для себя космос</h1>
+        <p> NOVA — это клуб для тех, кому интересно изучать звёзды, планеты и всё, что находится за пределами нашей Земли.</p>
+        <a class="button" href="#about">Узнать больше</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>О нашем клубе</h2>
+        <p>Мы собираемся, чтобы вместе узнавать новое о Вселенной. На встречах участники изучают основы астрономии, смотрят обучающие материалы и проводят наблюдения за ночным небом.</p>
+        <p>К нам могут присоединиться новички. Специальные знания не нужны, главное — интерес к космосу и желание учиться.</p>
+        <p><b>Наша цель:</b> сделать изучение астрономии интересным и доступным для каждого.</p>
+    </section>
+
+    <section id="directions">
+        <h2>Чем мы занимаемся</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Наблюдение за звёздами</h3>
+                <p>Изучаем созвездия и учимся находить интересные объекты на ночном небе.</p>
+            </div>
+            <div class="card">
+                <h3>Планеты</h3>
+                <p>Узнаём больше о планетах Солнечной системы и их особенностях.</p>
+            </div>
+            <div class="card">
+                <h3>Космические открытия</h3>
+                <p>Обсуждаем новые открытия, космические миссии и работу учёных.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="program" id="program">
+        <h2>Расписание встреч</h2>
+        <p>Встречи клуба проходят несколько раз в неделю. Можно выбрать удобный день.</p>
+        <table class="schedule">
+            <tr>
+                <th>День</th>
+                <th>Тема встречи</th>
+                <th>Время</th>
+            </tr>
+            <tr>
+                <td>Понедельник</td>
+                <td>Знакомство с астрономией</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Среда</td>
+                <td>Планеты Солнечной системы</td>
+                <td>17:00</td>
+            </tr>
+            <tr>
+                <td>Суббота</td>
+                <td>Наблюдение за звёздами</td>
+                <td>19:00</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <h2>Хочешь к нам присоединиться?</h2>
+        <p>Оставь свои контактные данные, и мы расскажем подробнее о клубе.</p>
+        <form>
+            <label for="name">Твоё имя:</label>
+            <input type="text" id="name" placeholder="Введите имя">
+
+            <label for="email">Электронная почта:</label>
+            <input type="email" id="email" placeholder="Введите email">
+
+            <label for="message">Сообщение:</label>
+            <textarea id="message" placeholder="Напиши пару слов"></textarea>
+
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 NOVA клуб астрономии</p>
+    </footer>
+
+</body>
+</html>
